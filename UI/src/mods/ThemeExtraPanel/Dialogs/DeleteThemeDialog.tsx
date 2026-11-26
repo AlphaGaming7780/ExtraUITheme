@@ -1,8 +1,8 @@
 import classNames from "classnames";
 import { useLocalization } from "cs2/l10n";
 import { trigger } from "cs2/api";
-import { Button } from "../../../../game-ui/common/input/button/button";
-import { DialogButtonSCSS } from "../../../../game-ui/common/input/button/themes/dialog-button.module.scss";
+import { Button } from "@game-ui/common/input/button/button";
+import { DialogButtonSCSS } from "@game-ui/common/input/button/themes/dialog-button.module.scss";
 import { ExtraUIThemeDialog } from "./ExtraUIThemeDialog";
 import styles from "./DeleteThemeDialog.module.scss";
 

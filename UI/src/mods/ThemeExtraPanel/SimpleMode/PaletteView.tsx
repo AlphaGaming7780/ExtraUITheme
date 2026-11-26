@@ -3,7 +3,7 @@ import { trigger } from "cs2/api";
 import { useLocalization } from "cs2/l10n";
 import { Color } from "cs2/bindings";
 import { Tooltip } from "cs2/ui";
-import { TintedIcon } from "../../../../game-ui/common/image/tinted-icon";
+import { TintedIcon } from "@game-ui/common/image/tinted-icon";
 import { PaletteEntry, Theme } from "../ThemeTypes";
 import { matchesSearch } from "../../Helpers/search";
 import { remToPx } from "../../Helpers/RemHelper";

@@ -1,5 +1,5 @@
 import { ReactNode, useEffect } from "react";
-import { Dialog } from "../../../../game-ui/common/panel/dialog/dialog";
+import { Dialog } from "@game-ui/common/panel/dialog/dialog";
 import styles from "./ExtraUIThemeDialog.module.scss";
 
 // Marks <body> only while one of this panel's own dialogs is mounted, so the :global(.dialog_E8_) width override stays scoped to us.

@@ -1,9 +1,9 @@
 // PRESERVED, NOT CURRENTLY USED — DO NOT DELETE. ThemeExtraPanel's original selector-grouped Advanced mode, kept for a future per-selector-scoped-override rework.
 
 import { useMemo, useState } from "react";
-import { FoldoutItem } from "../../../../game-ui/common/foldout/foldout-item";
-import { TintedIcon } from "../../../../game-ui/common/image/tinted-icon";
-import { TypedListRenderer } from "../../../../game-ui/common/typed-renderer/typed-renderer";
+import { FoldoutItem } from "@game-ui/common/foldout/foldout-item";
+import { TintedIcon } from "@game-ui/common/image/tinted-icon";
+import { TypedListRenderer } from "@game-ui/common/typed-renderer/typed-renderer";
 import { CssDeclaration } from "../DeclarationRow/CssDeclarationTypes";
 import { cssDeclarationRowComponents } from "../DeclarationRow/CssDeclarationRow";
 import { matchesSearch } from "../../Helpers/search";

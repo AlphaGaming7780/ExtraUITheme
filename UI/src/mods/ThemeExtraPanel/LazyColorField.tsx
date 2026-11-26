@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Color } from "cs2/bindings";
-import { ColorField } from "../../../game-ui/common/input/color-picker/color-field/color-field";
+import { ColorField } from "@game-ui/common/input/color-picker/color-field/color-field";
 import { setIdentifyBlocked } from "../Helpers/identify";
 import styles from "./LazyColorField.module.scss";
 
