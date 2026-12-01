@@ -15,13 +15,16 @@ ExtraUITheme lets you customize the look of the Cities: Skylines II UI directly 
 Requires [ExtraLib](https://mods.paradoxplaza.com/mods/75724/Windows) as a dependency.
 
 # Features
-* Simple mode — the game's colors grouped into a short palette: change one color and every related variable follows. Hover a color to see where it's used in the game UI.
-* Advanced mode — every :root-overridable variable exposed as a flat, searchable list.
+* Simple mode — the game's colors grouped into a short palette: change one color and every related variable follows, keeping its shade and transparency. Palettes follow game updates automatically.
+* Advanced mode — every :root-overridable variable exposed as a flat, searchable list. Variables edited by hand keep their value over the palette.
+* Identify — hover a palette, a variable or a color, and the matching parts of the game UI blink.
+* Theme check — see the variables of a theme that no longer match the game, and clean them up in one click.
 * Built-in presets — ready-made themes you can apply instantly.
 * Custom themes — fork, rename, clone, and save your own themes.
 * Undo / Redo — step back and forward through your theme edits with Ctrl+Z / Ctrl+Y, rebindable in Settings.
 * Shared themes — automatically load themes bundled by other mods, alongside your own.
-* Import / Export — share themes as plain JSON.
+* Import / Export — share themes as plain JSON, checked against the game before importing.
+* Everywhere — open the panel in game, in the main menu or in the editor with Ctrl+Shift+T (rebindable), and choose where its button shows in Settings.
 
 # Translation
 ⚠️ This mod uses Crowdin so there may be inconsistencies with translations due to translations from different translators ⚠️
@@ -36,7 +39,7 @@ Requires [ExtraLib](https://mods.paradoxplaza.com/mods/75724/Windows) as a depen
 - ❌Portuguese 0%
 - ❌Portuguese, Brazilian 0%
 - ❌Russian 0%
-- ⚠️Spanish 86% : elGendo87
+- ⚠️Spanish 88% : elGendo87
 
 Help translate: https://crowdin.com/project/extrauitheme
 
@@ -52,7 +55,7 @@ Thanks to everyone who helped along the way during development, and a special th
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.1" />
+	<ModVersion Value="1.2" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.6.*" />
 	<!--Dependency for the mod, can be set multiple times-->
@@ -72,7 +75,7 @@ Thanks to everyone who helped along the way during development, and a special th
 * Import shows the same check before importing, and refuses themes made with a newer version of the mod.
 * Undo/Redo covers palette changes and Clean up, one step each.
 * New shortcut to open or close the panel (Ctrl+Shift+T by default, rebindable in Settings).
-* The panel button is now hidden in the main menu and the editor by default. Turn it back on in Settings; the shortcut opens the panel either way.
+* The panel can now be opened from the main menu and the editor with the shortcut. You can also show its button there from the mod's Settings.
 
 ### Fixes
 * Themes now apply everywhere in the modern UI (some menu, tooltip and header colors kept the game value).
@@ -81,6 +84,9 @@ Thanks to everyone who helped along the way during development, and a special th
 
 ### Other
 * Theme files are now versioned. Older themes are upgraded when saved, with a backup of the original file.
+
+### Localisation
+* Spanish : 86% → 88%
 	</ChangeLog>
 	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
 	<ExternalLink Type="crowdin" Url="https://crowdin.com/project/extrauitheme" />
