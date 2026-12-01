@@ -39,6 +39,8 @@ namespace ExtraUITheme
             }
 
             m_Setting = new Setting(this);
+            // Old dedicated settings file: <UserData>/ExtraUITheme.coc (FileLocation before ModsSettings).
+            m_Setting.MigrateSettingsFile(nameof(ExtraUITheme), Logger, nameof(ExtraUITheme));
             m_Setting.RegisterInOptionsUI();
             m_Setting.RegisterKeyBindings();
 

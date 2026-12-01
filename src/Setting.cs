@@ -10,7 +10,7 @@ using System.Collections.Generic;
 
 namespace ExtraUITheme
 {
-    [FileLocation(nameof(ExtraUITheme))]
+    [FileLocation("ModsSettings\\" + nameof(ExtraUITheme))]
     [SettingsUIGroupOrder(kThemesGroup, kPanelGroup, kKeybindingGroup)]
     [SettingsUIShowGroupName(kThemesGroup, kPanelGroup, kKeybindingGroup)]
     [SettingsUIKeyboardAction(nameof(TogglePanelBinding), kUsage)]
