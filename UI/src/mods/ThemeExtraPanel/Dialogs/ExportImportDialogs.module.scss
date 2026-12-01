@@ -165,7 +165,6 @@
 .exportDisplay {
     @extend %dialogTextBox;
     white-space: pre-wrap;
-    word-break: break-word;
     // Dialog's body centers text by default (fine for <textarea>, but a plain <div> inherits it) - undo it here.
     text-align: left;
 }
@@ -175,7 +174,6 @@
     @extend %dialogTextBox;
     overflow-x: hidden;
     overflow-y: auto;
-    resize: none;
 }
 
 // Overlay placeholder, not the native `placeholder` attribute - `::placeholder` is unsupported in this engine.

@@ -55,9 +55,9 @@ Thanks to everyone who helped along the way during development, and a special th
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.2" />
+	<ModVersion Value="1.2.1" />
 	<!--Recommended version of the base game to use the mod-->
-	<GameVersion Value="1.6.*" />
+	<GameVersion Value="1.7.*" />
 	<!--Dependency for the mod, can be set multiple times-->
 	<Dependency Id="75724" />
 	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
@@ -65,28 +65,9 @@ Thanks to everyone who helped along the way during development, and a special th
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<!--<ChangeLog Value="" />-->
 	<ChangeLog>
-### Features
-* New Simple mode — the game's colors are grouped into a short palette (accent, backgrounds, texts, states...). Change one color and every related variable follows, keeping its lighter/darker shade and transparency.
-  * Open a palette card to see its variables, each with a link to it in Advanced mode.
-  * Variables edited by hand in Advanced mode keep their value. Click their lock to make them follow the palette again.
-  * Palettes follow game updates: colors are recalculated automatically against the new game UI.
-* Identify — hover a palette, one of its variables or a color in Advanced mode, and the matching parts of the game UI blink.
-* Theme check — a banner shows the variables of a theme that no longer match the game (removed, broken reference, wrong value type...). "Clean up" removes them in one click, and Undo brings them back.
-* Import shows the same check before importing, and refuses themes made with a newer version of the mod.
-* Undo/Redo covers palette changes and Clean up, one step each.
-* New shortcut to open or close the panel (Ctrl+Shift+T by default, rebindable in Settings).
-* The panel can now be opened from the main menu and the editor with the shortcut. You can also show its button there from the mod's Settings.
-
 ### Fixes
-* Themes now apply everywhere in the modern UI (some menu, tooltip and header colors kept the game value).
-* Advanced mode shows the default values of the interface you use (modern or legacy).
-* Better performance: dragging or resizing the panel and editing colors no longer drops FPS.
-
-### Other
-* Theme files are now versioned. Older themes are upgraded when saved, with a backup of the original file.
-
-### Localisation
-* Spanish : 86% → 88%
+* Updated for game version 1.7.0f1 (Parks & Adventures).
+* Removed CSS properties the game UI does not support (fewer warnings in UI.log).
 	</ChangeLog>
 	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
 	<ExternalLink Type="crowdin" Url="https://crowdin.com/project/extrauitheme" />
