@@ -28,7 +28,7 @@ Requires [ExtraLib](https://mods.paradoxplaza.com/mods/75724/Windows) as a depen
 
 # Translation
 ⚠️ This mod uses Crowdin so there may be inconsistencies with translations due to translations from different translators ⚠️
-- ✔️French 100%
+- ⚠️French 98%
 - ❌Chinese Simplified 0%
 - ❌Chinese Traditional 0%
 - ❌German 0%
@@ -39,7 +39,7 @@ Requires [ExtraLib](https://mods.paradoxplaza.com/mods/75724/Windows) as a depen
 - ❌Portuguese 0%
 - ❌Portuguese, Brazilian 0%
 - ❌Russian 0%
-- ⚠️Spanish 88% : elGendo87
+- ✔️Spanish 100% : elGendo87
 
 Help translate: https://crowdin.com/project/extrauitheme
 
@@ -68,6 +68,10 @@ Thanks to everyone who helped along the way during development, and a special th
 ### Fixes
 * Updated for game version 1.7.0f1 (Parks & Adventures).
 * Removed CSS properties the game UI does not support (fewer warnings in UI.log).
+
+### Localisation
+* French : 100% → 98%
+* Spanish : 88% → 100%
 	</ChangeLog>
 	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
 	<ExternalLink Type="crowdin" Url="https://crowdin.com/project/extrauitheme" />
