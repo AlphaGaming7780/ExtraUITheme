@@ -66,7 +66,7 @@ Thanks to everyone who helped along the way during development, and a special th
 	<!--<ChangeLog Value="" />-->
 	<ChangeLog>
 ### Fixes
-* Updated for game version 1.7.0f1 (Parks & Adventures).
+* Updated for game version 1.7.0f1 (Parks &amp; Adventures).
 * Removed CSS properties the game UI does not support (fewer warnings in UI.log).
 
 ### Localisation
